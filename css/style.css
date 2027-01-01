@@ -90,3 +90,11 @@ body{position:relative}main,footer{position:relative;z-index:1}
 .branch .sp.on .d{opacity:.9}
 .branch .f{animation:spin 110s linear infinite}
 @media(max-width:760px){.branch{opacity:.5}}
+.wallets{margin-top:3.5rem;max-width:38rem}
+.wallets>p{color:var(--mute);font-size:.9rem;margin-top:.5rem}
+.wallets ul{list-style:none;margin-top:1rem}
+.wallets li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.2rem 1rem;align-items:center;padding:1rem 0;border-bottom:1px solid var(--line)}
+.wallets strong{font-weight:500}.wallets small{color:var(--mute)}
+.wallets code{grid-column:1;font:.82rem/1.6 ui-monospace,monospace;overflow-wrap:anywhere;user-select:all}
+.wallets button{grid-column:2;grid-row:1/span 2;min-width:5.6rem;padding:.4rem 1rem;border:1px solid var(--line);border-radius:99px;background:var(--bg);color:var(--ink);font:inherit;font-size:.85rem;cursor:pointer;transition:border-color .4s,translate .4s}
+.wallets button:hover{border-color:var(--ice);translate:0 -2px}

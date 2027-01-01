@@ -124,3 +124,10 @@ br.innerHTML+=el(twine,'t')+out;
 lines=[...br.querySelectorAll('.m,.t')];sprouts=[...br.querySelectorAll('.sp')];grow()};
 new ResizeObserver(build).observe($('main'));addEventListener('load',build);
 addEventListener('scroll',grow,{passive:true});addEventListener('resize',grow)}
+
+// Copy wallet addresses (falls back to selecting the text)
+document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',async()=>{
+const code=b.parentElement.querySelector('code');
+try{await navigator.clipboard.writeText(code.textContent.trim());b.textContent='Copied'}
+catch(e){getSelection().selectAllChildren(code);b.textContent='Selected'}
+setTimeout(()=>b.textContent='Copy',1800)}));
